@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-Only the **latest release** (`models-vN`) is supported. Gaggiuino Local Profiler pins the exact release and SHA-256 of every file it downloads.
+Only the **latest release** (`models-vN`) is supported. Golden Layer Project pins the exact release and SHA-256 of every file it downloads.
 
 ## Reporting a Vulnerability
 
