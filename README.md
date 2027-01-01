@@ -1,7 +1,7 @@
 # glp-models
 
 Model weights for the on-device bean photo cut-out ("sticker") feature of
-[Gaggiuino Local Profiler](https://github.com/mxkissnr/gaggiuino-local-profiler).
+[Golden Layer Project](https://github.com/mxkissnr/gaggiuino-local-profiler).
 The app's Docker build downloads these files from this repository's releases,
 verifies their SHA-256 and serves them locally. Nothing is fetched from a
 third party at runtime and the cut-out runs entirely in the browser.

@@ -2,7 +2,7 @@ glp-models
 Copyright 2026 mxkissnr
 
 This repository redistributes machine-learning model weights for the
-Gaggiuino Local Profiler (GLP) on-device bean photo cut-out feature.
+Golden Layer Project (GLP) on-device bean photo cut-out feature.
 
 isnet-general-use-int8.onnx
   Derived from IS-Net "isnet-general-use" (DIS, Highly Accurate Dichotomous
